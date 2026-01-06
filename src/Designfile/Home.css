@@ -1,0 +1,64 @@
+
+body{
+  background-size: cover; 
+  background-color: blueviolet;
+}
+
+html, body{
+  margin:0;
+  padding:0;
+  min-height:100vh
+} 
+
+.flex-container{
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: auto;
+  justify-content: space-around;
+
+}
+
+h1{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 30px;
+  color: gray;
+}
+
+.spacing{
+  display:'flex';
+  align-self: center;
+  justify-content: center;
+}
+
+.obj1{
+  display:flex;
+  align-self: baseline;
+}
+
+.obj2{
+  display:flex;
+  align-self: baseline;
+}
+
+.obj3{
+  display:flex;
+  align-self: baseline;
+}  
+
+
+.searchObj{
+  display: flex;
+  position: absolute;
+  justify-self: center;
+  bottom: 70%;
+  
+  
+}
+
+.chatObj{
+  display: flex;
+  position:absolute;
+  justify-self: right;
+  bottom:5.5%;
+}
